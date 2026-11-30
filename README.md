@@ -72,6 +72,10 @@ Recommended:
 - Chain ID: `6359` (`0x18d7`)
 - Block explorer: [LORA Explorer](https://explorer.lorachain.org/)
 
+To check a transfer, paste its transaction hash into the explorer search bar and open the matching transaction.
+For example, [this transfer](https://explorer.lorachain.org/tx/0x7105c8d35834c8408e439bbe57fa9913975ddcc65175d97fcd23ce098ddebbd3)
+shows `Success` and a value of `1 LRB`.
+
 By far the most common scenario is people wanting to simply interact with the Lora
 network: create accounts; transfer funds; deploy and interact with contracts. For this
 particular use case, the user doesn't care about years-old historical data, so we can
