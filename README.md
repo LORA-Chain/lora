@@ -69,8 +69,10 @@ Recommended:
 
 ### Full node on the main Lora network
 
+- Network name: `LORA Chain`
 - Chain ID: `6359` (`0x18d7`)
 - RPC URL: `https://rpc.lorachain.org`
+- Currency symbol: `LRB`
 - Block explorer: [LORA Explorer](https://explorer.lorachain.org/)
 
 To check a transfer, paste its transaction hash into the explorer search bar and open the matching transaction.
