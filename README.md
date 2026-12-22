@@ -69,8 +69,10 @@ Recommended:
 
 ### Full node on the main Lora network
 
+- Network name: `LORA Chain`
 - Chain ID: `6359` (`0x18d7`)
 - RPC URL: `https://rpc.lorachain.org`
+- Currency symbol: `LRB`
 - Block explorer: [LORA Explorer](https://explorer.lorachain.org/)
 
 In MetaMask, select [Add a custom network](https://support.metamask.com/configure/networks/how-to-add-a-custom-network-rpc/#adding-a-network-manually), enter the settings above with `LORA Chain` as the network name and `LRB` as the currency symbol, then select **Save**.
