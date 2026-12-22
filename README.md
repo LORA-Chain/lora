@@ -73,6 +73,8 @@ Recommended:
 - RPC URL: `https://rpc.lorachain.org`
 - Block explorer: [LORA Explorer](https://explorer.lorachain.org/)
 
+In MetaMask, select [Add a custom network](https://support.metamask.com/configure/networks/how-to-add-a-custom-network-rpc/#adding-a-network-manually), enter the settings above with `LORA Chain` as the network name and `LRB` as the currency symbol, then select **Save**.
+
 To check a transfer, paste its transaction hash into the explorer search bar and open the matching transaction.
 For example, [this transfer](https://explorer.lorachain.org/tx/0x7105c8d35834c8408e439bbe57fa9913975ddcc65175d97fcd23ce098ddebbd3)
 shows `Success` and a value of `1 LRB`.
